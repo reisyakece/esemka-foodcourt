@@ -1,0 +1,17 @@
+C:\Users\RPL\source\repos\belajar winform\bin\Debug\belajar winform.exe.config
+C:\Users\RPL\source\repos\belajar winform\bin\Debug\belajar winform.exe
+C:\Users\RPL\source\repos\belajar winform\bin\Debug\belajar winform.pdb
+C:\Users\RPL\source\repos\belajar winform\obj\Debug\belajar winform.csproj.AssemblyReference.cache
+C:\Users\RPL\source\repos\belajar winform\obj\Debug\belajar_winform.Properties.Resources.resources
+C:\Users\RPL\source\repos\belajar winform\obj\Debug\belajar winform.csproj.GenerateResource.cache
+C:\Users\RPL\source\repos\belajar winform\obj\Debug\belajar winform.csproj.CoreCompileInputs.cache
+C:\Users\RPL\source\repos\belajar winform\obj\Debug\belajar winform.exe
+C:\Users\RPL\source\repos\belajar winform\obj\Debug\belajar winform.pdb
+C:\Users\RPL\source\repos\belajar winform\obj\Debug\belajar winform.exe.config
+C:\Users\RPL\source\repos\belajar winform\obj\Debug\belajar_winform.Form1.resources
+C:\Users\RPL\source\repos\belajar winform\obj\Debug\belajar_winform.Form2.resources
+C:\Users\RPL\source\repos\belajar winform\obj\Debug\belajar_winform.Form3.resources
+C:\Users\RPL\source\repos\belajar winform\obj\Debug\belajar_winform.Form4.resources
+C:\Users\RPL\source\repos\belajar winform\bin\Debug\EntityFramework.dll
+C:\Users\RPL\source\repos\belajar winform\bin\Debug\EntityFramework.xml
+C:\Users\RPL\source\repos\belajar winform\obj\Debug\belajar .C9E3089B.Up2Date
