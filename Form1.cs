@@ -16,5 +16,12 @@ namespace belajar_winform
         {
             InitializeComponent();
         }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            var formAdmin = new Form3();
+            formAdmin.Show();
+            this.Hide();
+        }
     }
 }
